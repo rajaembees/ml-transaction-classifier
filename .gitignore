@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+outputs/report_*.html
+outputs/report_*.md
+.DS_Store
+Thumbs.db
